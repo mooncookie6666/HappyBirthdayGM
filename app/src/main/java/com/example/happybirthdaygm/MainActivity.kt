@@ -75,7 +75,9 @@ fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier){
         Image(
             painter = image,
             contentDescription = null,
-            contentScale = ContentScale.Crop
+            modifier = Modifier.fillMaxSize(),
+            contentScale = ContentScale.Crop,
+            alpha = 0.5F
         )
         GreetingText(
             message = stringResource(R.string.happy_birthday_text),
