@@ -32,9 +32,9 @@ class MainActivity : ComponentActivity() {
             HappyBirthdayGMTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     GreetingImage(
-                            message = stringResource(R.string.happy_birthday_text),
-                            from = stringResource(R.string.signature_text),
-                            modifier = Modifier.padding(innerPadding)
+                        message = stringResource(R.string.happy_birthday_text),
+                        from = stringResource(R.string.signature_text),
+                        modifier = Modifier.padding(innerPadding)
                     )
                 }
             }
@@ -78,8 +78,8 @@ fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier){
             contentScale = ContentScale.Crop
         )
         GreetingText(
-            message = "Happy Birthday Sam!",
-            from = "From Emma",
+            message = stringResource(R.string.happy_birthday_text),
+            from = stringResource(R.string.signature_text),
             modifier = Modifier.padding(8.dp)
         )
     }
@@ -89,8 +89,8 @@ fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier){
 @Composable
 fun BirthdayCardPreview() {
     HappyBirthdayGMTheme {
-        GreetingImage (
-            message = "Happy Birthday Sam!",
-            from = "From Emma")
-    }
+        GreetingImage(
+            message = stringResource(R.string.happy_birthday_text),
+            from = stringResource(R.string.signature_text)
+        )
 }
